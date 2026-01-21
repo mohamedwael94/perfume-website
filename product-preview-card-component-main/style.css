@@ -1,0 +1,119 @@
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Public+Sans:ital,wght@0,100..900;1,100..900&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Public+Sans:ital,wght@0,100..900;1,100..900&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+    :root {
+        --Green-500: hsl(158, 36%, 37%);
+        --Green-700: hsl(158, 42%, 18%);
+        --Black: hsl(212, 21%, 14%);
+        --Grey: hsl(228, 12%, 48%);
+        --Cream: hsl(30, 38%, 92%);
+        --White: hsl(0, 0%, 100%);
+    }
+
+    * {
+        padding: 0px;
+        margin: 0px;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: "Quicksand", sans-serif;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        background-color: var(--Cream);
+    }
+
+    .Product-card_container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .Product-card_container img {
+        width: 300px;
+        height: 450px;
+        border-radius: 8px 0 0 8px;
+    }
+
+    .Product-card_container .product-card__content {
+        background-color: #fff;
+        width: 300px;
+        height: 450px;
+        padding: 32px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: left;
+        border-radius: 0 8px 8px 0;
+    }
+
+    .Product-card_container .product-card__content .Perfume {
+        line-height: 1.2;
+        letter-spacing: 5px;
+        font-size: 12px;
+        color: var(--Grey);
+        text-transform: uppercase;
+        width: 100%
+    }
+
+    .Product-card_container .product-card__content h1 {
+        font-family: "Fraunces", serif;
+        font-size: 32px;
+        font-weight: bold;
+        color: black;
+        margin: 24px 0;
+    }
+
+    .Product-card_container .product-card__content .content {
+        font-size: 14px;
+        font-weight: medium;
+        color: var(--Grey);
+    }
+
+    .Product-card_container .product-card__content .product-card__price {
+        display: flex;
+        align-items: center;
+        padding: 32px 0;
+        width: 100%;
+    }
+
+    .Product-card_container .product-card__content .product-card__price .product-card__price--after {
+        font-family: "Fraunces";
+        color: #3D8168;
+        font-weight: bold;
+        font-size: 32px;
+        margin-right: 16px;
+    }
+
+    .Product-card_container .product-card__content .product-card__price .product-card__price--before {
+        color: var(--Grey);
+        font-size: 13px;
+        font-weight: medium;
+        line-height: 1.2;
+        text-decoration:line-through;
+    }
+
+    .Product-card_container .product-card__content .add-to-cart {
+        background-color: #3D8168;
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        font-size: 14px;
+        font-weight: 700;
+        line-height: 1.1;
+        padding: 12px 50px;
+        width: 230px;
+        transition: 0.3s all ease;
+    }
+
+    .product-card__content .add-to-cart::before { 
+        content: url(./images/icon-cart.svg);
+        padding-right: 10PX;
+    }
+
+    .product-card__content .add-to-cart:hover { 
+        background-color: var(--Green-700);
+    }
